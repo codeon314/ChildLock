@@ -54,7 +54,7 @@ A lightweight Windows system tray utility that blocks system-wide keyboard and m
 #### Option 1: Build with Visual Studio 2026 (IDE)
 1. Clone the repository:
    ~~~powershell
-   git clone https://github.com/<your-username>/ChildLock.git
+   git clone https://github.com/codeon314/ChildLock.git
    ~~~
 2. Launch **Visual Studio 2026** **as Administrator** *(required if you plan to run or debug the app directly from the IDE)*.
 3. Open the solution (`ChildLock.sln` / `ChildLock.slnx`) or open `ChildLock\ChildLock.csproj`.
@@ -66,7 +66,7 @@ A lightweight Windows system tray utility that blocks system-wide keyboard and m
 Ensure the **.NET 10 SDK** is installed, then run the following commands from a terminal:
 
 ~~~powershell
-git clone https://github.com/<your-username>/ChildLock.git
+git clone https://github.com/codeon314/ChildLock.git
 cd ChildLock
 dotnet restore
 dotnet build -c Release
