@@ -1,6 +1,7 @@
 # Child Lock
 
 ## RIP NIghtmare Eclipse 
+I was working on this project at the time Nightmare Eclipse passed away. This repo is dedicated to him. RIP Nightmare, you are an eternal legend, and will be missed by many.
 
 A lightweight Windows system tray utility that blocks system-wide keyboard and mouse input while keeping your screen visible—ideal for letting children watch videos, preventing pet keyboard walks, or cleaning your peripherals without pausing playback or locking Windows.
 
