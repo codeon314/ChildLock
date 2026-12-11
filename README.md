@@ -1,5 +1,7 @@
 # Child Lock
 
+## RIP NIghtmare Eclipse 
+
 A lightweight Windows system tray utility that blocks system-wide keyboard and mouse input while keeping your screen visible—ideal for letting children watch videos, preventing pet keyboard walks, or cleaning your peripherals without pausing playback or locking Windows.
 
 ## Features
